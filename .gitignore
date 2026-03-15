@@ -1,0 +1,17 @@
+# XAMPP / PHP / Composer
+vendor/
+.composer/
+composer.lock
+php_errors.log
+
+# Database & SMTP Credentials (VERY IMPORTANT)
+config.php
+email_log.txt
+debug_log.txt
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# User Uploads (Optional, depends on if you want them in Git)
+# productimages/*
